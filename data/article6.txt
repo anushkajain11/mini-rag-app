@@ -1,0 +1,7 @@
+Faithfulness and Hallucination
+
+Faithfulness measures whether a model’s output is grounded in the provided context. An unfaithful answer may include information that doesn’t exist in the retrieved documents.
+
+Hallucination occurs when the model invents information or misinterprets context. RAG reduces hallucination by providing the model with grounding documents, but it does not eliminate it entirely.
+
+Evaluation of faithfulness is critical for applications like knowledge-based assistants, compliance systems, and medical question-answering. Metrics like BLEU, ROUGE, or specialized LLM evaluation frameworks (e.g., Deepeval, Promptfoo) are often used to measure output faithfulness.

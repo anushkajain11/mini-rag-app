@@ -1,0 +1,13 @@
+Evaluation of RAG Systems
+
+Building a RAG system is not enough; it must be evaluated rigorously. Common evaluation criteria include:
+
+Answer Relevancy: Does the output answer the user’s question?
+
+Faithfulness: Is the output supported by retrieved context?
+
+Retrieval Accuracy: Were the most relevant documents retrieved?
+
+Latency: How quickly does the system return answers?
+
+Automating these evaluations allows developers to compare different embeddings, vector stores, chunk sizes, and LLMs. Proper evaluation is key to improving both the reliability and usability of a RAG system.

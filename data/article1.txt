@@ -1,0 +1,11 @@
+What is Retrieval-Augmented Generation (RAG)?
+
+RAG stands for Retrieval-Augmented Generation. It is a method where a language model retrieves external documents to ground its answers, rather than relying solely on memorized knowledge. By fetching relevant information before generating a response, RAG reduces the chances of hallucinations and improves answer accuracy.
+
+RAG pipelines typically involve three steps: 
+1) splitting documents into chunks, 
+2) embedding the chunks into a vector database, and 
+3) retrieving the most relevant chunks for a query. 
+The retrieved information is then passed to the language model to generate a grounded response. Popular vector databases like FAISS or Chroma are often used for storage and similarity search.
+
+RAG has become increasingly popular for building knowledge-based chatbots, question-answering systems, and AI assistants because it enables models to provide more factual and up-to-date responses without retraining the model itself.

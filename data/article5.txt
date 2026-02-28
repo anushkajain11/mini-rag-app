@@ -1,0 +1,7 @@
+Top-k Retrieval
+
+The top-k parameter defines how many chunks or documents are retrieved from the vector database for a given query. For example, top-k=3 retrieves the three most relevant documents.
+
+A higher top-k can increase recall, ensuring relevant information is included, but may also introduce noise, reducing precision. Conversely, a low top-k might miss relevant context.
+
+Choosing the right top-k depends on the dataset size, chunking strategy, and the downstream LLM. Fine-tuning these parameters is crucial for building high-quality RAG systems.

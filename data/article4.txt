@@ -1,0 +1,7 @@
+Document Chunking in RAG
+
+In RAG systems, documents are split into smaller units called chunks. Chunking improves retrieval precision because smaller pieces of information are easier to match with a query.
+
+However, there’s a trade-off: small chunks may miss context, while large chunks may include irrelevant information. Developers often add chunk overlap, meaning adjacent chunks share some content, to maintain context.
+
+Chunk size and overlap directly affect retrieval accuracy and answer quality, making them important hyperparameters when building RAG systems.

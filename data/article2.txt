@@ -1,0 +1,7 @@
+Basics of Large Language Models (LLMs)
+
+A Large Language Model (LLM) is an AI model trained on massive amounts of text data to understand and generate human-like language. LLMs can perform a wide variety of tasks, including answering questions, summarizing text, generating code, and translating languages.
+
+While LLMs are powerful, they are prone to generating hallucinations, meaning they sometimes output information that is plausible but not true. To control their outputs, parameters such as temperature, top-k, and top-p (nucleus sampling) are often used. Temperature controls randomness, while top-k/top-p affects how many potential words the model considers at each step.
+
+By combining LLMs with retrieval (RAG), developers can ground model responses in real data and reduce hallucination, improving reliability for real-world applications.

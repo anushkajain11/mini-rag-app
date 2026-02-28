@@ -1,0 +1,7 @@
+Understanding Vector Databases
+
+A vector database is a storage system optimized for similarity search in high-dimensional vector space. In NLP, text is transformed into embeddings—numerical representations capturing semantic meaning—and stored in a vector database.
+
+When a user query is received, it is also converted into an embedding, and the database searches for the most similar vectors using metrics like cosine similarity or Euclidean distance. This allows RAG systems to retrieve documents that are semantically relevant to the question.
+
+Popular vector databases include FAISS, Milvus, and Chroma. Using vector databases enables fast and efficient retrieval even from large datasets, making them essential for production-ready RAG pipelines.

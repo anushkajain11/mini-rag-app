@@ -43,9 +43,7 @@ print(f"Created {len(splits)} chunks.")
 # 3. Embeddings + Vector Store
 # -----------------------------
 
-embeddings = OllamaEmbeddings(model="llama3")  
-# If available, better embedding model:
-# OllamaEmbeddings(model="mxbai-embed-large")
+embeddings = OllamaEmbeddings(model="mxbai-embed-large")
 
 vectorstore = Chroma.from_documents(
     documents=splits,
@@ -60,7 +58,7 @@ retriever = vectorstore.as_retriever(search_kwargs={"k": 3})
 # 4. LLM
 # -----------------------------
 
-llm = ChatOllama(model="llama3")
+llm = ChatOllama(model="gemma2:9b", base_url="http://localhost:11434/", max_token=2000, temperature=0.5)
 
 
 # -----------------------------

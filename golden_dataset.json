@@ -1,0 +1,225 @@
+[
+  {
+    "input": "What is RAG?",
+    "expected_output": "RAG stands for Retrieval-Augmented Generation. It is a method where a language model retrieves external documents to ground its answers, rather than relying solely on memorized knowledge. By fetching relevant information before generating a response, RAG reduces the chances of hallucinations and improves answer accuracy.",
+    "context": "article1.txt",
+    "category": "Basic Definition"
+  },
+  {
+    "input": "What are the three steps in a RAG pipeline?",
+    "expected_output": "RAG pipelines typically involve three steps: (1) splitting documents into chunks, (2) embedding the chunks into a vector database, and (3) retrieving the most relevant chunks for a query.",
+    "context": "article1.txt",
+    "category": "Factual Recall - Process"
+  },
+  {
+    "input": "Why is RAG useful?",
+    "expected_output": "RAG has become increasingly popular for building knowledge-based chatbots, question-answering systems, and AI assistants because it enables models to provide more factual and up-to-date responses without retraining the model itself. It reduces the chances of hallucinations and improves answer accuracy.",
+    "context": "article1.txt",
+    "category": "Conceptual Understanding"
+  },
+  {
+    "input": "What vector databases are commonly used in RAG?",
+    "expected_output": "Popular vector databases like FAISS or Chroma are often used for storage and similarity search in RAG systems.",
+    "context": "article1.txt",
+    "category": "Factual Recall - Examples"
+  },
+  {
+    "input": "What is a Large Language Model?",
+    "expected_output": "A Large Language Model (LLM) is an AI model trained on massive amounts of text data to understand and generate human-like language. LLMs can perform a wide variety of tasks, including answering questions, summarizing text, generating code, and translating languages.",
+    "context": "article2.txt",
+    "category": "Basic Definition"
+  },
+  {
+    "input": "What are hallucinations in LLMs?",
+    "expected_output": "While LLMs are powerful, they are prone to generating hallucinations, meaning they sometimes output information that is plausible but not true.",
+    "context": "article2.txt",
+    "category": "Problem Definition"
+  },
+  {
+    "input": "What parameters control LLM outputs?",
+    "expected_output": "To control LLM outputs, parameters such as temperature, top-k, and top-p (nucleus sampling) are often used. Temperature controls randomness, while top-k/top-p affects how many potential words the model considers at each step.",
+    "context": "article2.txt",
+    "category": "Technical Details"
+  },
+  {
+    "input": "How does combining LLMs with retrieval help?",
+    "expected_output": "By combining LLMs with retrieval (RAG), developers can ground model responses in real data and reduce hallucination, improving reliability for real-world applications.",
+    "context": "article2.txt",
+    "category": "Multi-hop Reasoning"
+  },
+  {
+    "input": "What is a vector database?",
+    "expected_output": "A vector database is a storage system optimized for similarity search in high-dimensional vector space. In NLP, text is transformed into embeddings—numerical representations capturing semantic meaning—and stored in a vector database.",
+    "context": "article3.txt",
+    "category": "Basic Definition"
+  },
+  {
+    "input": "How does a vector database process queries?",
+    "expected_output": "When a user query is received, it is also converted into an embedding, and the database searches for the most similar vectors using metrics like cosine similarity or Euclidean distance. This allows RAG systems to retrieve documents that are semantically relevant to the question.",
+    "context": "article3.txt",
+    "category": "Process Understanding"
+  },
+  {
+    "input": "Name some popular vector databases.",
+    "expected_output": "Popular vector databases include FAISS, Milvus, and Chroma.",
+    "context": "article3.txt",
+    "category": "Factual Recall - Examples"
+  },
+  {
+    "input": "Why are vector databases important for RAG?",
+    "expected_output": "Using vector databases enables fast and efficient retrieval even from large datasets, making them essential for production-ready RAG pipelines.",
+    "context": "article3.txt",
+    "category": "Conceptual Understanding"
+  },
+  {
+    "input": "What is document chunking?",
+    "expected_output": "In RAG systems, documents are split into smaller units called chunks. Chunking improves retrieval precision because smaller pieces of information are easier to match with a query.",
+    "context": "article4.txt",
+    "category": "Basic Definition"
+  },
+  {
+    "input": "What is the trade-off in document chunking?",
+    "expected_output": "There's a trade-off: small chunks may miss context, while large chunks may include irrelevant information.",
+    "context": "article4.txt",
+    "category": "Conceptual Understanding - Trade-offs"
+  },
+  {
+    "input": "What is chunk overlap?",
+    "expected_output": "Developers often add chunk overlap, meaning adjacent chunks share some content, to maintain context.",
+    "context": "article4.txt",
+    "category": "Technical Concept"
+  },
+  {
+    "input": "Why are chunk size and overlap important?",
+    "expected_output": "Chunk size and overlap directly affect retrieval accuracy and answer quality, making them important hyperparameters when building RAG systems.",
+    "context": "article4.txt",
+    "category": "Conceptual Understanding"
+  },
+  {
+    "input": "What is the top-k parameter?",
+    "expected_output": "The top-k parameter defines how many chunks or documents are retrieved from the vector database for a given query. For example, top-k=3 retrieves the three most relevant documents.",
+    "context": "article5.txt",
+    "category": "Technical Definition"
+  },
+  {
+    "input": "What happens if top-k is too high?",
+    "expected_output": "A higher top-k can increase recall, ensuring relevant information is included, but may also introduce noise, reducing precision.",
+    "context": "article5.txt",
+    "category": "Conceptual Understanding - Parameters"
+  },
+  {
+    "input": "What happens if top-k is too low?",
+    "expected_output": "Conversely, a low top-k might miss relevant context.",
+    "context": "article5.txt",
+    "category": "Conceptual Understanding - Parameters"
+  },
+  {
+    "input": "How do you choose the right top-k value?",
+    "expected_output": "Choosing the right top-k depends on the dataset size, chunking strategy, and the downstream LLM. Fine-tuning these parameters is crucial for building high-quality RAG systems.",
+    "context": "article5.txt",
+    "category": "Multi-hop Reasoning"
+  },
+  {
+    "input": "What is faithfulness in RAG systems?",
+    "expected_output": "Faithfulness measures whether a model's output is grounded in the provided context. An unfaithful answer may include information that doesn't exist in the retrieved documents.",
+    "context": "article6.txt",
+    "category": "Evaluation Metrics"
+  },
+  {
+    "input": "What is hallucination in the context of LLMs?",
+    "expected_output": "Hallucination occurs when the model invents information or misinterprets context.",
+    "context": "article6.txt",
+    "category": "Problem Definition"
+  },
+  {
+    "input": "Does RAG eliminate hallucination completely?",
+    "expected_output": "RAG reduces hallucination by providing the model with grounding documents, but it does not eliminate it entirely.",
+    "context": "article6.txt",
+    "category": "Nuanced Understanding"
+  },
+  {
+    "input": "Why is faithfulness evaluation important?",
+    "expected_output": "Evaluation of faithfulness is critical for applications like knowledge-based assistants, compliance systems, and medical question-answering.",
+    "context": "article6.txt",
+    "category": "Application Understanding"
+  },
+  {
+    "input": "What metrics are used to measure faithfulness?",
+    "expected_output": "Metrics like BLEU, ROUGE, or specialized LLM evaluation frameworks (e.g., Deepeval, Promptfoo) are often used to measure output faithfulness.",
+    "context": "article6.txt",
+    "category": "Factual Recall - Tools"
+  },
+  {
+    "input": "What are the common evaluation criteria for RAG systems?",
+    "expected_output": "Common evaluation criteria include: Answer Relevancy (Does the output answer the user's question?), Faithfulness (Is the output supported by retrieved context?), Retrieval Accuracy (Were the most relevant documents retrieved?), and Latency (How quickly does the system return answers?).",
+    "context": "article7.txt",
+    "category": "Factual Recall - List"
+  },
+  {
+    "input": "Why is evaluation important for RAG systems?",
+    "expected_output": "Automating these evaluations allows developers to compare different embeddings, vector stores, chunk sizes, and LLMs. Proper evaluation is key to improving both the reliability and usability of a RAG system.",
+    "context": "article7.txt",
+    "category": "Conceptual Understanding"
+  },
+  {
+    "input": "What is answer relevancy?",
+    "expected_output": "Answer Relevancy measures whether the output answers the user's question.",
+    "context": "article7.txt",
+    "category": "Evaluation Metrics"
+  },
+  {
+    "input": "What is retrieval accuracy?",
+    "expected_output": "Retrieval Accuracy measures whether the most relevant documents were retrieved.",
+    "context": "article7.txt",
+    "category": "Evaluation Metrics"
+  },
+  {
+    "input": "What does temperature control in LLMs?",
+    "expected_output": "Temperature controls randomness in LLM outputs.",
+    "context": "article2.txt",
+    "category": "Technical Definition"
+  },
+  {
+    "input": "What similarity metrics are used in vector databases?",
+    "expected_output": "Vector databases use metrics like cosine similarity or Euclidean distance to search for the most similar vectors.",
+    "context": "article3.txt",
+    "category": "Technical Details"
+  },
+  {
+    "input": "What are embeddings?",
+    "expected_output": "Embeddings are numerical representations capturing semantic meaning of text.",
+    "context": "article3.txt",
+    "category": "Basic Definition"
+  },
+  {
+    "input": "What is the capital of France?",
+    "expected_output": "I do not have enough information in the provided documents.",
+    "context": "none",
+    "category": "Out-of-Scope - General Knowledge"
+  },
+  {
+    "input": "How do I train a neural network from scratch?",
+    "expected_output": "I do not have enough information in the provided documents.",
+    "context": "none",
+    "category": "Out-of-Scope - Related but Not Covered"
+  },
+  {
+    "input": "What is the weather today?",
+    "expected_output": "I do not have enough information in the provided documents.",
+    "context": "none",
+    "category": "Out-of-Scope - Unrelated"
+  },
+  {
+    "input": "Who invented the transformer architecture?",
+    "expected_output": "I do not have enough information in the provided documents.",
+    "context": "none",
+    "category": "Out-of-Scope - AI History"
+  },
+  {
+    "input": "What programming language is best for RAG?",
+    "expected_output": "I do not have enough information in the provided documents.",
+    "context": "none",
+    "category": "Out-of-Scope - Implementation Details"
+  }
+]
+
